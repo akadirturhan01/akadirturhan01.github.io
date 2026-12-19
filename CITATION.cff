@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Abdülkadir Turhan — Academic Research Portfolio"
+message: "If you reference this academic portfolio or metadata collection, please cite it as below."
+type: software
+authors:
+  - family-names: "Turhan"
+    given-names: "Abdülkadir"
+    orcid: "https://orcid.org/0009-0004-5452-0930"
+    affiliation: "Department of Architecture, Faculty of Architecture, Çukurova University, Adana, Türkiye"
+url: "https://akadirturhan01.github.io/"
+repository-code: "https://github.com/akadirturhan01/akadirturhan01.github.io"
+license: CC-BY-4.0
+keywords:
+  - computational architecture
+  - urban heritage
+  - digital palimpsest
+  - generative AI
+  - healthcare ergonomics
+  - clinical data science
