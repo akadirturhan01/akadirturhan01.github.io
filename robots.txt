@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://akadirturhan01.github.io/sitemap.xml
